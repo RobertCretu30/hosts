@@ -14,3 +14,4 @@ fi
 verifica $nume $ip 8.8.8.8
 done
 
+echo "Bezea"
